@@ -1,0 +1,246 @@
+(footprint "RESAD3800W75L1600D550_RM_W"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 19.0005 -3.9477 0)
+		(layer "F.SilkS")
+		(uuid "400d8f96-dfa0-4004-8913-4292115183c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RESAD3800W75L1600D550_RM_W"
+		(at 19.0005 3.9477 0)
+		(layer "F.Fab")
+		(uuid "c32910a1-55c9-414a-8ea2-2ad808be4e3c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99ea3fd9-75a4-4d1c-a9ee-8f020834df16")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd47b20c-b76f-4ad6-ae22-dc07c83ecd7b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 1.062 0)
+		(end 11 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d21e48f8-e653-4186-ae46-02ada90dc0a4")
+	)
+	(fp_line
+		(start 11 -2.75)
+		(end 27 -2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43bb4c28-8bf1-45e9-a6dc-6261f7d720e8")
+	)
+	(fp_line
+		(start 11 2.75)
+		(end 11 -2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbe72f4d-1256-4dee-92f2-4a54c9de1f7c")
+	)
+	(fp_line
+		(start 27 -2.75)
+		(end 27 2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "036e4b43-5356-4fba-bb9a-a229a4c8d083")
+	)
+	(fp_line
+		(start 27 0)
+		(end 36.938 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2654712-8606-4fe6-8e53-16f13eeda4b5")
+	)
+	(fp_line
+		(start 27 2.75)
+		(end 11 2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f93fa7ef-ba87-488e-9610-e6300528658c")
+	)
+	(fp_line
+		(start -0.962 -3.1)
+		(end 38.963 -3.1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a7cb0aa7-c435-4804-895a-ea3c24368879")
+	)
+	(fp_line
+		(start -0.962 3.1)
+		(end -0.962 -3.1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5fa6c21-b949-49b7-9f03-8d7b2ff39460")
+	)
+	(fp_line
+		(start 38.963 -3.1)
+		(end 38.963 3.1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "90bd9ed9-00b9-4a4d-bfae-f771e1eb847d")
+	)
+	(fp_line
+		(start 38.963 3.1)
+		(end -0.962 3.1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02f4488b-96a8-46c3-8669-31e0ba65eb3e")
+	)
+	(fp_line
+		(start 0 0)
+		(end 11 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00eeeb00-9f99-4516-8ae6-764396e143ab")
+	)
+	(fp_line
+		(start 11 -2.75)
+		(end 27 -2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac423dea-4b22-40e8-83dc-62dfac165744")
+	)
+	(fp_line
+		(start 11 2.75)
+		(end 11 -2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0af4e0ea-8ff0-45d6-95fe-098beffe34a2")
+	)
+	(fp_line
+		(start 27 -2.75)
+		(end 27 2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92586f0d-459a-4cb1-864e-197270676ceb")
+	)
+	(fp_line
+		(start 27 0)
+		(end 38 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52a7aefe-e651-4903-bea6-ba759c7d5410")
+	)
+	(fp_line
+		(start 27 2.75)
+		(end 11 2.75)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e29555e8-ced4-46af-b2ea-3ab010790ca9")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.425 1.425)
+		(drill 0.95)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(uuid "9d595d5b-2852-4340-927f-12e2d025fc38")
+	)
+	(pad "2" thru_hole circle
+		(at 38 0)
+		(size 1.425 1.425)
+		(drill 0.95)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(uuid "51a2a70a-8c18-4d6e-886c-2874ab56402f")
+	)
+	(embedded_fonts no)
+	(model "D:/KiCAD/Elbilsprojekt-main/Elbilsprojekt-main/Library_Filer/ROX3SJ56R/3D/ROX3SJ56R.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

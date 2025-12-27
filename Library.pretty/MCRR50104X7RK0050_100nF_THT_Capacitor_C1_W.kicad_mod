@@ -1,0 +1,267 @@
+(footprint "MCRR50104X7RK0050_100nF_THT_Capacitor_C1_W"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.54 -3.4377 0)
+		(layer "F.SilkS")
+		(uuid "9ed6049c-3e25-4264-8d72-5789cd86f8a8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MCRR50104X7RK0050_100nF_THT_Capacitor_C1_W"
+		(at 2.54 3.4377 0)
+		(layer "F.Fab")
+		(uuid "a79abcb1-166e-4cb4-abf2-4d40251ccd30")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "868c33ca-61ff-4f64-ae9d-20b90caade50")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6ea0415-02cd-486d-98f1-be4a65803e23")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.2 0)
+		(end -1.2 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ac091213-b67a-45f6-b72a-5445c85bd080")
+	)
+	(fp_line
+		(start -1.2 0)
+		(end -1.1 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c53baa71-02e0-4369-a677-d64bd1ec7f74")
+	)
+	(fp_line
+		(start -1.1 0)
+		(end -1.2 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4ebfc2d9-9fc6-43fb-a017-09bb217ad4f6")
+	)
+	(fp_line
+		(start -1.1 0)
+		(end -1.1 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c9e0aa3-b720-4cee-bf60-98556a72f517")
+	)
+	(fp_line
+		(start 0 -1.59)
+		(end 5.08 -1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0eaa8bb-ac3d-46a7-a6df-0d7bdf8e9b8f")
+	)
+	(fp_line
+		(start 0 -1)
+		(end 0 -1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "093311db-f443-4c58-89e6-fbeb5cdccef2")
+	)
+	(fp_line
+		(start 0 1.59)
+		(end 0 1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "012dcb8e-f384-4a9d-8975-502bad1d4db6")
+	)
+	(fp_line
+		(start 5.08 -1.59)
+		(end 5.08 -1)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a9b02ea-fdb4-4984-9c08-3de00dc93409")
+	)
+	(fp_line
+		(start 5.08 1)
+		(end 5.08 1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "378bb6ef-5353-468d-bdff-79b475d223af")
+	)
+	(fp_line
+		(start 5.08 1.59)
+		(end 0 1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "37c458c4-aa09-4567-ba09-b7f862cceaa9")
+	)
+	(fp_line
+		(start -1.607 -2.59)
+		(end 6.687 -2.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3aefa851-b30c-4581-8dec-956e7513ca8f")
+	)
+	(fp_line
+		(start -1.607 2.59)
+		(end -1.607 -2.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "90346c89-1125-4081-b952-2f2ecc3372e6")
+	)
+	(fp_line
+		(start 6.687 -2.59)
+		(end 6.687 2.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0b551a78-6894-4b82-b2e1-b1f9e26146dd")
+	)
+	(fp_line
+		(start 6.687 2.59)
+		(end -1.607 2.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d06fd9a9-9620-4571-a5d7-12a6c675eed4")
+	)
+	(fp_line
+		(start 0 -1.59)
+		(end 0 1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ac02689-1388-4c0a-8592-ecd8c1765775")
+	)
+	(fp_line
+		(start 0 1.59)
+		(end 5.08 1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5613ef37-a0e9-4a0f-ac4b-df995ae9d75d")
+	)
+	(fp_line
+		(start 5.08 -1.59)
+		(end 0 -1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51137a22-1cde-41bb-b1aa-9bff7b5284cc")
+	)
+	(fp_line
+		(start 5.08 1.59)
+		(end 5.08 -1.59)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e39ccb3c-8887-48c7-a6a4-5aabc1e2ab22")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.214 1.214)
+		(drill 0.708)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "a40b292f-a19d-4254-9880-901dc0c5cf73")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 1.214 1.214)
+		(drill 0.708)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(uuid "7032ae1d-4e4a-4e0c-bd57-c9fbc3a46a31")
+	)
+	(embedded_fonts no)
+	(model "D:/KiCAD/Elbilsprojekt-main/Elbilsprojekt-main/Library_Filer/MCRR50104X7RK0050/3D/MCRR50104X7RK0050.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
